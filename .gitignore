@@ -60,8 +60,9 @@ captures/
 .externalNativeBuild
 .cxx/
 
-# Google Services (e.g. APIs or Firebase)
-# google-services.json
+# Google Services (e.g. APIs or Firebase). The app does not use Firebase; if you add it later,
+# keep your own google-services.json local (download it from the Firebase console).
+google-services.json
 
 # Freeline
 freeline.py
